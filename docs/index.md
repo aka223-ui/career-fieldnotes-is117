@@ -121,3 +121,23 @@ Defer animations, analytics, blog platform, AI chatbot, contact database and ext
 
 ### Assistance and remaining inputs
 ChatGPT inspected the current repository, course Portfolio Plan example/checklist and incoming feedback; drafted this Plan, preserved existing Research and prepared technical checks. The learner chose recruiter/projects-first and supplied the LinkedIn URL. Résumé, group repository/prototype, actual group contribution and portfolio-specific peer review remain pending. Professional materials and complete A/B implementations are planned, not claimed finished. No new career role facts or personal eligibility claims were added.
+
+## Build A/B
+
+- [Layout A — projects first](../portfolio.html?v=a)
+- [Layout B — introduction first](../portfolio.html?v=b)
+- [Repository and local setup](https://github.com/aka223-ui/career-fieldnotes-is117#build-ab)
+
+Both layouts share the Career Fieldnotes identity, case studies, résumé draft, profile links, and “Explore my projects” action. A puts project evidence directly below the hero. B puts the approach and professional materials there, with the same projects afterward.
+
+### Same-task checks
+
+On December 3, AI ran the same find-and-open checks in a local browser in A and B. In both, the Explore link reached the projects with Enter, both case studies and the CampusFuel contribution were present, and the résumé target rendered readable education and coursework sections. Both layouts exposed the same destinations. The GitHub profile, three repositories, Ita-Tees live demo, and CampusFuel research links returned HTTP 200. LinkedIn matched the student-supplied URL; the signed-out request was blocked, so profile contents could not be confirmed. The CampusFuel repository contains research, with the pickup prototype identified as planned. The résumé is an AI-assisted coursework draft based on documented evidence.
+
+### Peer feedback and launch choice
+
+Issue #1 flagged confusing employer-source verification. Implemented the wording correction in [d929f9d](https://github.com/aka223-ui/career-fieldnotes-is117/commit/d929f9d59fc68d5f353e43bdc28c91dadb348515), which separates verified Amazon details from supplied Palantir details. Further Palantir verification remains open because the source was blocked. This milestone's commit references issues #1 and #2. [Reviewer retry and A/B walkthrough requested December 3](https://github.com/aka223-ui/career-fieldnotes-is117/issues/1#issuecomment-7397597258). Peer observations and hesitation are pending.
+
+Provisional launch choice: A. The recruiter can see the project evidence as the first section below the hero, with the résumé still available in shared navigation. B gives readers more context before project evidence. This is a layout judgment from the plan and browser inspection; a reviewer has yet to compare the versions.
+
+The learner chose the recruiter audience and projects-first order, supplied LinkedIn, and contributed the linked CampusFuel research. AI prepared the shared portfolio code, edited the case studies, drafted the résumé, and ran the technical checks. The full career reflection stays private in Canvas.

@@ -31,3 +31,11 @@ Complete: source-linked research and documentation. Thoughtful: alternatives and
 [Plan in the same public record](https://aka223-ui.github.io/career-fieldnotes-is117/docs/#plan) · [Plan issue #2](https://github.com/aka223-ui/career-fieldnotes-is117/issues/2).
 
 Recruiters/projects-first was selected. The Plan compares two content orders, preserves visual choices, proposes authority/reciprocity through real work and useful process notes, and defines five stories with checks. Both options include actual profile destinations and all three project-source destinations; résumé and group URL/contribution are explicitly pending. LinkedIn was supplied by the learner; external profile contents were not independently verified. Research is retained; no second Research submission is required. A/B implementation and real peer review/retest remain pending.
+
+## Build A/B
+
+- [Build A/B project record](https://aka223-ui.github.io/career-fieldnotes-is117/docs/#build-ab)
+- [A — projects first](https://aka223-ui.github.io/career-fieldnotes-is117/portfolio.html?v=a)
+- [B — introduction first](https://aka223-ui.github.io/career-fieldnotes-is117/portfolio.html?v=b)
+
+Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/portfolio.html?v=a` and `http://localhost:8000/portfolio.html?v=b`. No dependencies are required. The layouts share `portfolio.html`, `fieldnotes.css` and `portfolio.css`. The small `portfolio.js` script moves the projects section for B so visual and keyboard order agree. Both link to the same `resume.html` draft.

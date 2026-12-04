@@ -1,0 +1,74 @@
+.skip {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  transform: translateY(-200%);
+  background: var(--paper);
+  padding: 0.75rem;
+  z-index: 6;
+}
+
+.skip:focus {
+  transform: none;
+}
+
+.portfolio-hero {
+  padding-block: clamp(2.5rem, 6vw, 5rem);
+}
+
+.portfolio-tag {
+  align-self: flex-start;
+  margin-top: 0;
+}
+
+.role .case-title {
+  font:
+    2.15rem Georgia,
+    serif;
+  margin: 0;
+}
+
+.role p,
+#direction p,
+.resume p {
+  line-height: 1.65;
+  max-width: 66ch;
+}
+
+.role h4 {
+  margin-bottom: 0;
+}
+
+.case-links {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+}
+
+.material-links {
+  padding-inline-start: 1.2rem;
+}
+
+.resume {
+  max-width: 52rem;
+}
+
+.resume section {
+  padding-block: 1.75rem;
+}
+
+.resume h1 {
+  font-size: clamp(2.5rem, 7vw, 4rem);
+}
+
+@media (max-width: 750px) {
+  .portfolio-hero .hero-art {
+    min-height: 13rem;
+  }
+
+  .portfolio-hero .art-title {
+    font-size: 2rem;
+    margin-top: 0.75rem;
+  }
+}
