@@ -39,3 +39,7 @@ Recruiters/projects-first was selected. The Plan compares two content orders, pr
 - [B — introduction first](https://aka223-ui.github.io/career-fieldnotes-is117/portfolio.html?v=b)
 
 Run `python3 -m http.server 8000` from the repository root and open `http://localhost:8000/portfolio.html?v=a` and `http://localhost:8000/portfolio.html?v=b`. No dependencies are required. The layouts share `portfolio.html`, `fieldnotes.css` and `portfolio.css`. The small `portfolio.js` script moves the projects section for B so visual and keyboard order agree. Both link to the same `resume.html` draft.
+
+## Improve
+
+[Direct Improve submission record](https://aka223-ui.github.io/career-fieldnotes-is117/docs/#improve). Includes both layouts, peer feedback and existing provenance fix, updated CampusFuel contribution evidence, checks and pending reviewer retry.

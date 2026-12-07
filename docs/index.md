@@ -141,3 +141,32 @@ Issue #1 flagged confusing employer-source verification. Implemented the wording
 Provisional launch choice: A. The recruiter can see the project evidence as the first section below the hero, with the résumé still available in shared navigation. B gives readers more context before project evidence. This is a layout judgment from the plan and browser inspection; a reviewer has yet to compare the versions.
 
 The learner chose the recruiter audience and projects-first order, supplied LinkedIn, and contributed the linked CampusFuel research. AI prepared the shared portfolio code, edited the case studies, drafted the résumé, and ran the technical checks. The full career reflection stays private in Canvas.
+
+## Improve
+
+Updated December 7, 2026. Launch choice: A, projects first, following the existing recruiter-focused plan. This prioritizes case-study evidence; a faster review is a hypothesis, not a measured result.
+
+### Live versions and source
+
+- [A — projects first](../portfolio.html?v=a)
+- [B — introduction first](../portfolio.html?v=b)
+- [Portfolio repository](https://github.com/aka223-ui/career-fieldnotes-is117)
+- [Readable résumé draft](../resume.html)
+
+Both layouts share the same two case studies, personal-contribution labels, résumé, GitHub and LinkedIn profiles, and three project repositories. The stable CampusFuel case-study anchor is [portfolio.html#campusfuel](../portfolio.html?v=a#campusfuel); update this same case study as the team finishes.
+
+### Feedback → decision → change
+
+[Peer issue #1](https://github.com/aka223-ui/career-fieldnotes-is117/issues/1) identified ambiguous employer-source verification. Decision: implement clearer provenance and investigate blocked source access. [Fix d929f9d](https://github.com/aka223-ui/career-fieldnotes-is117/commit/d929f9d59fc68d5f353e43bdc28c91dadb348515) distinguishes dated Amazon verification from supplied, unverified Palantir details. This is research feedback, not evidence of a completed portfolio usability observation.
+
+A separate December 7 accuracy review found stale CampusFuel “Build planned” wording. Updated both layouts’ shared case study to label the published team demo, identify Abhinav’s actual AI-assisted checklist revision, and link its [code and evidence commit](https://github.com/njd54/is117_group_business/commit/e977cc4df14a4b8022b8e2dd445e62526e1e88c6). This makes individual work inspectable without implying authorship of the full group build. The change was identified by AI-assisted inspection, not attributed to an unrecorded peer observation. Group review remains in progress.
+
+### Verification
+
+Earlier December 3 checks opened both published layouts, project jumps, contribution and résumé destinations; local previews had no horizontal overflow at 375 CSS pixels. Those are prior AI-assisted results, not this revision’s browser results. New static and destination checks are recorded in the worklog. Current keyboard, phone and uncoached human checks remain pending unless recorded there. LinkedIn may require sign-in; its contents are not independently verified. The résumé is a coursework draft, not the previously uploaded private résumé PDF. Full reflection and personal eligibility remain private in Canvas. No career-source freshness claim is added.
+
+### Same-reviewer retry — pending
+
+[Portfolio walkthrough and retry request](https://github.com/aka223-ui/career-fieldnotes-is117/issues/1#issuecomment-7397597258) is already recorded. No reviewer reply was present on December 7. Ask the same classmate, without coaching, to name the target direction and find both case studies, personal contribution and evidence, résumé, both profiles and all three repositories in A and B. Record device/browser, any hesitation, expected versus observed result, chosen fix and same-person retry; swap roles and record that actual review. No completed walkthrough, reviewer approval, attendance or role swap is claimed. Keep unresolved feedback open. If waiting, contact Professor Williams; instructor contact is pending.
+
+AI assistance: repository and issue inspection, case-study correction, documentation and static checks. The student remains responsible for accuracy and explaining the decisions.
